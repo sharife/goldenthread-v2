@@ -3,14 +3,14 @@ title: "GOLDEN30: A Campaign for Our 30th Anniversary"
 sidebar:
   heading: Donate now and double your impact!
   text: >-
-    G﻿olden Thread Board members, past and present, have set a $28,000 Board
-    Match Challenge. 
+    G﻿olden Thread Board members, past and present, have set a Board Match
+    Challenge. 
 
 
     All donations made before 12/31 will be match up to $28,000.
 
 
-    [D﻿onate now to secu](https://goldenthread.my.salesforce-sites.com/donate/?dfId=a0n3Z00000tn4RsQAI)[the next 30 years of Golden Thread's vibrant future.](https://goldenthread.my.salesforce-sites.com/donate/?dfId=a0n3Z00000tn4RsQAI)
+    **[Donate now to secure the next 30 years of Golden Thread’s vibrant future.](<**[We invite you to join us in securing the next 30 years of Golden Thread’s vibrant future.](https://goldenthread.my.salesforce-sites.com/donate/?dfId=a0n3Z00000tn4RsQAI)**>)**
 ---
 ![](https://ucarecdn.com/5fd121e3-0c57-45da-882f-a10bf4692fba/)
 
