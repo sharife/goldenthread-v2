@@ -10,7 +10,7 @@ sidebar:
     All donations made before 12/31 will be match up to $28,000.
 
 
-    [D﻿onate now to secu](https://goldenthread.my.salesforce-sites.com/donate/?dfId=a0n3Z00000tn4RsQAI)[the next 30 years of Golden Thread's vibrant future.](https://goldenthread.my.salesforce-sites.com/donate/?dfId=a0n3Z00000tn4RsQAI)
+    [D﻿onate now to secure](https://goldenthread.my.salesforce-sites.com/donate/?dfId=a0n3Z00000tn4RsQAI)﻿[t he next 30 years of Golden Thread's vibrant future.](https://goldenthread.my.salesforce-sites.com/donate/?dfId=a0n3Z00000tn4RsQAI)
 ---
 ![](https://ucarecdn.com/5fd121e3-0c57-45da-882f-a10bf4692fba/)
 
