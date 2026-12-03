@@ -26,6 +26,36 @@ sidebar:
 
 **[We invite you to join us in securing the next 30 years of Golden Thread’s vibrant future.](https://goldenthread.my.salesforce-sites.com/donate/?dfId=a0n3Z00000tn4RsQAI)**
 
-
-
 ![30th Anniversary Board Match](https://ucarecdn.com/e3639abc-4367-456c-90b2-57c0c99237fd/)
+
+**In honor of our 30th Anniversary, Golden Thread Board Members, past and present, will match all donations made before 12/31 up to $28,000.**
+
+These dedicated individuals, and many others who've served on Golden Thread's Board since 1996, have volunteered their time and shared their expertise and resource to help Golden Thread thrive for 30 years!
+
+Selma Abinader
+May Allam
+Sahar Assaf
+John Atwood
+Farah Jehan Siddiqui Bullara
+Wynne Chan
+Nancy Chemaly
+Artin Der Minassians
+Nora el Samahy
+Humaira Ghilzai
+Rita Hovakimian
+Emin Maltepe
+Mona Masri
+Michelle Mulholland
+Nabra Nelson
+Rebecca Novick
+Evren Odçıkın
+Rana Orangi
+Sara Razavi
+Farzad Salimi
+Babak Sani
+Tanya Sleiman
+Matthew Spangler
+Torange Yeghiazarian
+Anonymous (4)
+
+#### [Will you join them today to help ensure Golden Thread's next 30 years?](https://goldenthread.my.salesforce-sites.com/donate/?dfId=a0n3Z00000tn4RsQAI)
