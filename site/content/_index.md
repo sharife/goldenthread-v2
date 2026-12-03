@@ -1,18 +1,18 @@
 ---
 title: Middle East Center Stage
 headline: GOLDEN30 Anniversary Campaign
-subtitle: An audacious fundraiser to celebrate our 30th birthday
+subtitle: $28,000 Board Match Announced Through 12/31
 background: https://ucarecdn.com/68b5ebf8-a3cb-4b96-ba52-2b1e3ab41095/
-cta: Donate now to ensure the next 30 years!
+cta: Donate now and double your impact!
 link: https://goldenthread.org/donate
 items:
-  - text: General and show-specific auditions for our 2027 Season are coming up!
-      Find our more about the shows, the roles, and the submission process
-      now.[](https://goldenthread.org/get-involved/casting/)
-    subtitle: "**2﻿027 Season Auditions o﻿n November 8 & 9!**"
-    image: https://ucarecdn.com/ea203625-8534-40df-a51c-726f9b04ac23/
-    cta: SIGN UP NOW!
-    link: https://goldenthread.org/get-involved/casting/
+  - subtitle: "**Donate now and double your impact!**"
+    text: G﻿olden Thread Board members, past and present, celebrate Golden Thread's
+      30th Anniversary with a $28,000 match for all donations made before 12/31!
+      There has never been a better time to support Golden Thread.
+    image: https://ucarecdn.com/187a0275-397f-4ce7-8417-2b829fd429cc/
+    cta: Donate now!
+    link: https://goldenthread.my.salesforce-sites.com/donate/?dfId=a0n3Z00000tn4RsQAI
   - subtitle: "**Kunafa and Shay Podcast C﻿elebrates 30 Years of Golden Thread**"
     text: H﻿osts Marina Johnson and Nabra Nelson take a sweeping look at 30 years of
       MENA/SWANA theater in the U.S. -- from Golden Thread's founding in 1996 to
