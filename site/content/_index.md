@@ -6,12 +6,12 @@ background: https://ucarecdn.com/68b5ebf8-a3cb-4b96-ba52-2b1e3ab41095/
 cta: Donate now and double your impact!
 link: https://goldenthread.org/donate
 items:
-  - subtitle: "**Donate now and double your impact!**"
+  - subtitle: "**Donate now and double your impact with our $28,000 Board Match!**"
     text: G﻿olden Thread Board members, past and present, celebrate Golden Thread's
       30th Anniversary with a $28,000 match for all donations made before 12/31!
       There has never been a better time to support Golden Thread.
-    image: https://ucarecdn.com/187a0275-397f-4ce7-8417-2b829fd429cc/
-    cta: Donate now!
+    image: https://ucarecdn.com/61aa2f6d-b806-4ebb-a25b-80a23e1ebca6/
+    cta: DONATE NOW!
     link: https://goldenthread.my.salesforce-sites.com/donate/?dfId=a0n3Z00000tn4RsQAI
   - subtitle: "**Kunafa and Shay Podcast C﻿elebrates 30 Years of Golden Thread**"
     text: H﻿osts Marina Johnson and Nabra Nelson take a sweeping look at 30 years of
