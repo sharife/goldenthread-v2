@@ -32,30 +32,30 @@ sidebar:
 
 These dedicated individuals, and many others who've served on Golden Thread's Board since 1996, have volunteered their time and shared their expertise and resource to help Golden Thread thrive for 30 years!
 
-Selma Abinader
-May Allam
-Sahar Assaf
-John Atwood
-Farah Jehan Siddiqui Bullara
-Wynne Chan
-Nancy Chemaly
-Artin Der Minassians
-Nora el Samahy
-Humaira Ghilzai
-Rita Hovakimian
-Emin Maltepe
-Mona Masri
-Michelle Mulholland
-Nabra Nelson
-Rebecca Novick
-Evren Odçıkın
-Rana Orangi
-Sara Razavi
-Farzad Salimi
-Babak Sani
-Tanya Sleiman
-Matthew Spangler
-Torange Yeghiazarian
+Selma Abinader\
+May Allam\
+Sahar Assaf\
+John Atwood\
+Farah Jehan Siddiqui Bullara\
+Wynne Chan\
+Nancy Chemaly\
+Artin Der Minassians\
+Nora el Samahy\
+Humaira Ghilzai\
+Rita Hovakimian\
+Emin Maltepe\
+Mona Masri\
+Michelle Mulholland\
+Nabra Nelson\
+Rebecca Novick\
+Evren Odçıkın\
+Rana Orangi\
+Sara Razavi\
+Farzad Salimi\
+Babak Sani\
+Tanya Sleiman\
+Matthew Spangler\
+Torange Yeghiazarian\
 Anonymous (4)
 
 #### [Will you join them today to help ensure Golden Thread's next 30 years?](https://goldenthread.my.salesforce-sites.com/donate/?dfId=a0n3Z00000tn4RsQAI)
