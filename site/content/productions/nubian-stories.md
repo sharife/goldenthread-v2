@@ -10,8 +10,8 @@ description: Sabila, a Nubian woman who was forcibly relocated from her village
   in the south of Egypt due to its intentional flooding for the construction of
   the Aswan High Dam, tells the story of her people through her own incredible
   biography as well as through the ancient Nubian folkloric tales.
-background: https://ucarecdn.com/e2aac346-2d11-442e-aedb-c4ebf588d047/
-titleimage: ""
+background: ""
+titleimage: https://ucarecdn.com/a5b7f77d-33d9-4af9-8abf-bcb30fb3f2d0/
 programlabel: ""
 pdflabel: View the digital program
 pdf: ""
