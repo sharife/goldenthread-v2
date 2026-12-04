@@ -20,12 +20,9 @@ background: https://ucarecdn.com/d1b961a8-0c22-4fc6-a02e-d7039dd7b701/
 
 ##### **[Will you join us in securing the next 30 years for Golden Thread?](https://goldenthread.my.salesforce-sites.com/donate/?dfId=a0n3Z00000tn4RsQAI)**
 
+![](https://ucarecdn.com/ab92e027-5167-476e-a471-b1d8296f0102/)
 
-
-#### **[2﻿027 SEASON](https://www.youtube.com/watch?v=x7diZuu4osY)**
-
-![](https://ucarecdn.com/ab92e027-5167-476e-a471-b1d8296f0102/ "Watch 2027 Season Preview Video")
-
-We invite you to make a donation before 2026 closes, and we would like to offer you [a special sneak peek into our 2027 season.](https://www.youtube.com/watch?v=x7diZuu4osY) Watch this special message from Artistic Director Nabra Nelson and Managing Director Wynne Chan!
+**[W﻿ATCH THE THE 2027 SEASON PREVIEW](https://www.youtube.com/watch?v=x7diZuu4osY)**\
+Watch this special message from Artistic Director Nabra Nelson and Managing Director Wynne Chan! We invite you to make a donation before 2026 closes, and we would like to offer you [a special sneak peek into our 2027 season.](https://www.youtube.com/watch?v=x7diZuu4osY)
 
 [](https://www.youtube.com/watch?v=x7diZuu4osY)
