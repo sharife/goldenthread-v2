@@ -24,7 +24,7 @@ director: Nabra Nelson
 featuring: ""
 additional: ""
 stage: Potrero Stage
-address: 1695 18th Street, San Francisco, CA 94107
+address: 1695 18th Street, San Francisco, CA
 ticketlink: ""
 cast:
   items: []
