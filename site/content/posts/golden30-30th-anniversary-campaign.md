@@ -18,8 +18,6 @@ background: https://ucarecdn.com/d1b961a8-0c22-4fc6-a02e-d7039dd7b701/
 
 **And our communities need us now more than ever.** As government funding dwindles and censorship rises, our next step is clear: build a strong foundation for growth and stability, ensuring that this essential cultural home continues to thrive.
 
-We invite you to make a donation before 2026 closes, and we would like to offer you a special sneak peek into our 2027 season. Watch this special message from Artistic Director Nabra Nelson and Managing Director Wynne Chan!
-
-**<﻿VIDEO>**
+We invite you to make a donation before 2026 closes, and we would like to offer you [a special sneak peek into our 2027 season.](https://www.youtube.com/watch?v=x7diZuu4osY) Watch this special message from Artistic Director Nabra Nelson and Managing Director Wynne Chan!
 
 ##### **[Will you join us in securing the next 30 years for Golden Thread?](https://goldenthread.my.salesforce-sites.com/donate/?dfId=a0n3Z00000tn4RsQAI)**
