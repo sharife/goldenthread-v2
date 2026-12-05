@@ -16,7 +16,7 @@ description: Sabila, a Nubian woman who was forcibly relocated from her village
 background: ""
 titleimage: https://ucarecdn.com/d2bfb8b4-97d2-44b0-b643-ba0f2dd50159/
 programlabel: ""
-pdflabel: View the digital program
+pdflabel: ""
 pdf: ""
 videos: []
 writer: Nabra Nelson & Mona Sherif-Nelson
