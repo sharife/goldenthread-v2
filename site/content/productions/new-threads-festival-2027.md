@@ -5,7 +5,7 @@ season: 2027
 date: 2026-12-04T23:06:58.247Z
 start: ""
 end: ""
-heading: Featuring staged readings of ICU (I See You) and The Empire
+heading: ""
 description: New Threads is Golden Thread’s annual staged reading series that
   engages its audience in the process of playmaking and allows writers of Middle
   Eastern and non-Middle Eastern descent an authentic and supportive space to
@@ -26,10 +26,10 @@ ticketinfo: ""
 lists:
   - heading: ""
     items:
-      - itemstart: 2027-05-22T00:00:13.792Z
-        itemend: 2027-05-23T19:00:13.805Z
+      - itemstart: ""
+        itemend: ""
         title: The Empire
-        pre: ""
+        pre: May 21-23, 2027
         subtitle: b﻿y Abhishek Majumdar
         text: "Commissioned by Golden Thread Productions with support from Humanitas
           Media, *The Empire* is based on Joshua Colangelo-Bryan’s book,
@@ -39,8 +39,9 @@ lists:
           hard-hitting play seeks to illuminate the human, political, and moral
           dimensions of one of the most complex and haunting sites of
           contemporary history."
-      - itemstart: 2027-05-30T00:00:31.296Z
-        itemend: 2027-05-30T19:00:31.311Z
+        image: https://ucarecdn.com/5e603ad1-1d2e-4dd7-b86d-b584fe795c38/
+      - itemstart: ""
+        itemend: ""
         title: ICU (I See You)
         subtitle: |-
           b﻿y Leyla Modirzadeh and Domenique Lozano\
@@ -48,7 +49,8 @@ lists:
         text: Inspired by Iran’s 2022–2023 “Women, Life, Freedom”
           movement, *ICU* illuminates the events and human experiences of the
           uprising through the intersecting lives of five Iranian women.
-        pre: ""
+        pre: May 29-30, 2027
+        image: https://ucarecdn.com/76f5ca34-881b-4df8-a38e-9ea8e0be1444/
 cast:
   items: []
   heading: ""
@@ -69,3 +71,7 @@ bottom:
   text: ""
 ---
 Since its launch in 2011, many New Threads plays and playwrights have continued on to receive mainstage productions, including most recently: *The Return* and *Pilgrimage*.
+
+
+
+This year's New Threads Festival features staged readings of two new plays.
