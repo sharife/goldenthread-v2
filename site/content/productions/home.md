@@ -11,7 +11,7 @@ description: A shrinking house. A girl in a bathtub waits. A man at a window
   balloons. A woman imagines a life of pleasure with the man who lives inside
   the TV. In a series of vignettes, an Iranian family reckons with the
   sacrifices they’ve made to secure a home and the possibility of leaving it.
-  Written by one of the most prominent contemporary Iranian playwrights, Home
+  Written by one of the most prominent contemporary Iranian playwrights, *Home*
   grapples with the cost of a deeply divided world on our most intimate
   relations.
 background: ""
