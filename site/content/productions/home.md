@@ -39,3 +39,5 @@ bottom:
   text: ""
 ---
 Founder Torange Yeghiazarian returns to Golden Thread to direct — having collaborated with Samini on *The Language of Wild Berries* in our 2022 Season.
+
+**A﻿ co-production with Crowded Fire Theater Company**
