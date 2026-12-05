@@ -14,7 +14,7 @@ description: Sabila, a Nubian woman who was forcibly relocated from her village
   Stories* is our new Artistic Director Nabra Nelson’s first full-length
   production at Golden Thread.
 background: ""
-titleimage: https://ucarecdn.com/d2bfb8b4-97d2-44b0-b643-ba0f2dd50159/
+titleimage: https://ucarecdn.com/70634fc1-97c4-4922-8165-7765e5718870/
 programlabel: ""
 pdflabel: ""
 pdf: ""
