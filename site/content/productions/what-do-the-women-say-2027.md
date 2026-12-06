@@ -10,8 +10,8 @@ description: In honor of International Women’s Day, Golden Thread’s *What Do
   Women Say?* returns to the Brava Theater Center. Featuring music, spoken word,
   dance, and theater by female Golden Thread artists, this event will be a
   celebration of the leadership of women in our communities.
-background: https://ucarecdn.com/de7adf14-9c22-4958-96fc-4395f1b26896/
-titleimage: ""
+background: ""
+titleimage: https://ucarecdn.com/fcd0b5eb-a607-4f37-b71c-72a4bbb75958/
 programlabel: ""
 writer: ""
 director: ""
