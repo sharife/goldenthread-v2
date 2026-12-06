@@ -35,4 +35,6 @@ bottom:
   logos: []
   text: ""
 ---
+![](https://ucarecdn.com/d547fabd-c52e-4440-9d2d-af453f906fe0/)
+
 Acclaimed director, dramaturg, and academic Marina Johnson helms the English-language premiere after having co-directed the world premiere with playwright Samer Al-Saber at the National Palestinian Theatre, Al-Hakawati.
