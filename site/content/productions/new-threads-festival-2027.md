@@ -37,8 +37,8 @@ lists:
         subtitle: b﻿y Abhishek Majumdar
         text: "Commissioned by Golden Thread Productions with support from Humanitas
           Media, *The Empire* is based on Joshua Colangelo-Bryan’s book,
-          *[Through the Gates of Hell: American Injustice at Guantánamo
-          Bay](https://humanitasmedia.org/human-rights-books/)*Drawing on
+          [Through the Gates of Hell: American Injustice at Guantanamo
+          Bay](https://humanitasmedia.org/human-rights-books/). Drawing on
           interviews with a wide range of voices connected to Guantánamo, this
           hard-hitting play seeks to illuminate the human, political, and moral
           dimensions of one of the most complex and haunting sites of
