@@ -6,10 +6,13 @@ date: 2026-12-04T23:06:58.247Z
 start: 2027-05-22T01:00:00.000Z
 end: 2027-05-31T01:00:00.000Z
 heading: ""
-description: New Threads is Golden Thread’s annual staged reading series that
-  engages its audience in the process of playmaking and allows writers of Middle
-  Eastern and non-Middle Eastern descent an authentic and supportive space to
-  develop work about the Middle East.
+description: "J﻿oin us for Golden Thread’s beloved staged reading series that
+  brings the newest plays in development by some of the most exciting voices to
+  our audiences. Since 2011, New Threads gives opportunity and resource to
+  writers of MENA and non-MENA descent an authentic and supportive space to
+  develop work about the our region. This year's Festival features two
+  exceptional plays in development: *The Empire* by b﻿y Abhishek Majumdar and
+  *ICU (I See You)* by b﻿y Leyla Modirzadeh and Domenique Lozano."
 titleimage: https://ucarecdn.com/8e6af798-5308-4d01-af91-3513f5c98090/
 program: ""
 pdflabel: ""
@@ -23,6 +26,7 @@ address: 1695 18th Street, San Francisco, CA
 visitlink: ""
 ticketlink: ""
 ticketinfo: ""
+misc: ""
 lists:
   - heading: ""
     items:
@@ -77,4 +81,4 @@ bottom:
   heading: ""
   text: ""
 ---
-#### **This year's New Threads Festival features staged readings of two new plays.**
+E﻿ach reading will be followed by a talkback with the artists.
