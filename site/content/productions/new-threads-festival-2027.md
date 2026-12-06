@@ -3,8 +3,8 @@ title: New Threads Festival 2027
 pre: ""
 season: 2027
 date: 2026-12-04T23:06:58.247Z
-start: 2027-05-22T01:00:00.000Z
-end: 2027-05-31T01:00:00.000Z
+start: 2027-05-21T20:00:00.000Z
+end: 2027-05-30T20:00:00.000Z
 heading: ""
 description: "J﻿oin us for Golden Thread’s beloved staged reading series that
   brings the newest plays in development by some of the most exciting voices to
@@ -72,13 +72,10 @@ photos3:
 bottom:
   logos: []
   heading: ""
-  text: Since its launch in 2011, many New Threads plays have continued on to
-    receive mainstage productions, such as *The Return* by Hana Eady,
-    *Pilgrimage* by Humaira Ghilzai and Bridgette Dutta Portman, *Scenes From
-    71* Years *by Hannah Khalil,* We Swim, We Talk, We Go to War *and* Urge For
-    Going *by Mona Mansour,* Oh My Sweet Land *by Amir Nizar Zuabi,*
-    Autobiography Of A Terrorist *by Saïd Sayrafiezadeh,* The Most Dangerous
-    Highway In The World *by Kevin Artigue, and 444 Days* by Torange
-    Yeghiazarian.
+  text: ""
 ---
-#### **New Threads Festival 2027 Line-Up**
+Since its launch in 2011, many New Threads plays have continued on to receive mainstage productions, such as *The Return* by Hana Eady, *Pilgrimage* by Humaira Ghilzai and Bridgette Dutta Portman, *Scenes From 71* *Years* by Hannah Khalil, *We Swim, We Talk, We Go to War* and *Urge For Going* by Mona Mansour, *Oh My Sweet Land* by Amir Nizar Zuabi, *Autobiography Of A Terrorist* by Saïd Sayrafiezadeh, *The Most Dangerous Highway In The World* by Kevin Artigue, and *444 Days* by Torange Yeghiazarian.
+
+
+
+## **New Threads Festival 2027 Line-Up**
