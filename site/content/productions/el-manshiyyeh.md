@@ -3,7 +3,7 @@ title: El-Manshiyyeh
 pre: ""
 season: 2027
 date: 2026-12-05T02:49:10.747Z
-start: 2027-09-18T00:00:10.752Z
+start: 2027-09-17T20:00:10.752Z
 end: 2027-10-10T19:00:10.757Z
 heading: ""
 description: Inspired by Thornton Wilder’s *Our Town* and set in the city by the
