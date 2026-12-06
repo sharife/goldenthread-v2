@@ -37,6 +37,6 @@ bottom:
   logos: []
   text: ""
 ---
-[The International Women's Day 2027](https://www.internationalwomensday.com/)theme is **Progress Parity**. The campaign encourages individuals, organizations and communities to recognize progress, share ideas, challenge barriers and explore meaningful ways to advance gender equality. 
+[The International Women's Day 2027](https://www.internationalwomensday.com/)theme is **Progress Parity**.  The campaign encourages individuals, organizations and communities to recognize progress, share ideas, challenge barriers and explore meaningful ways to advance gender equality. 
 
 At its heart, the Progress Parity campaign is built around a powerful, forward-looking philosophy: Progress builds progress.
