@@ -3,7 +3,7 @@ title: Nubian Stories
 pre: ""
 season: 2027
 date: 2026-12-04T22:37:24.101Z
-start: 2027-04-17T00:00:24.113Z
+start: 2027-04-16T20:00:24.113Z
 end: 2027-05-09T18:00:24.124Z
 heading: ""
 description: >-
