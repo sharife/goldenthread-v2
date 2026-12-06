@@ -6,14 +6,10 @@ date: 2026-12-04T23:06:58.247Z
 start: 2027-05-22T01:00:00.000Z
 end: 2027-05-31T01:00:00.000Z
 heading: ""
-description: >-
-  New Threads is Golden Thread’s annual staged reading series that engages its
-  audience in the process of playmaking and allows writers of Middle Eastern and
-  non-Middle Eastern descent an authentic and supportive space to develop work
-  about the Middle East. 
-
-
-  Since its launch in 2011, many New Threads plays have continued on to receive mainstage productions, such as *The Return* by Hana Eady, *Pilgrimage* by Humaira Ghilzai and Bridgette Dutta Portman, *Scenes From 71* Years* by Hannah Khalil, *We Swim, We Talk, We Go to War* and *Urge For Going* by Mona Mansour, *Oh My Sweet Land* by Amir Nizar Zuabi, *Autobiography Of A Terrorist* by Saïd Sayrafiezadeh, *The Most Dangerous Highway In The World* by Kevin Artigue, and *444 Days* by Torange Yeghiazarian.
+description: New Threads is Golden Thread’s annual staged reading series that
+  engages its audience in the process of playmaking and allows writers of Middle
+  Eastern and non-Middle Eastern descent an authentic and supportive space to
+  develop work about the Middle East.
 titleimage: https://ucarecdn.com/8e6af798-5308-4d01-af91-3513f5c98090/
 program: ""
 pdflabel: ""
@@ -59,7 +55,14 @@ cast:
   items: []
   heading: ""
 mentions:
-  text: ""
+  text: Since its launch in 2011, many New Threads plays have continued on to
+    receive mainstage productions, such as *The Return* by Hana Eady,
+    *Pilgrimage* by Humaira Ghilzai and Bridgette Dutta Portman, *Scenes From
+    71* Years *by Hannah Khalil,* We Swim, We Talk, We Go to War *and* Urge For
+    Going *by Mona Mansour,* Oh My Sweet Land *by Amir Nizar Zuabi,*
+    Autobiography Of A Terrorist *by Saïd Sayrafiezadeh,* The Most Dangerous
+    Highway In The World *by Kevin Artigue, and 444 Days* by Torange
+    Yeghiazarian.
 photos:
   heading: ""
   items: []
