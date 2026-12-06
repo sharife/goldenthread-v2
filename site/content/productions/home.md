@@ -1,6 +1,6 @@
 ---
 title: Home
-pre: ""
+pre: A﻿ co-production with Crowded Fire Theater Company
 season: 2027
 date: 2026-12-05T02:36:50.275Z
 start: 2027-07-10T00:00:50.281Z
@@ -38,6 +38,6 @@ bottom:
   logos: []
   text: ""
 ---
-Founder Torange Yeghiazarian returns to Golden Thread to direct — having collaborated with Samini on *The Language of Wild Berries* in our 2022 Season.
+![](https://ucarecdn.com/f6844d51-b734-4ef7-bcf1-2d003f2ea97d/)
 
-**A﻿ co-production with Crowded Fire Theater Company**
+Founder Torange Yeghiazarian returns to Golden Thread to direct — having collaborated with Samini on *The Language of Wild Berries* in our 2022 Season.
