@@ -72,13 +72,10 @@ photos3:
 bottom:
   logos: []
   heading: ""
-  text: Since its launch in 2011, many New Threads plays have continued on to
-    receive mainstage productions, such as *The Return* by Hana Eady,
-    *Pilgrimage* by Humaira Ghilzai and Bridgette Dutta Portman, *Scenes From
-    71* Years *by Hannah Khalil,* We Swim, We Talk, We Go to War *and* Urge For
-    Going *by Mona Mansour,* Oh My Sweet Land *by Amir Nizar Zuabi,*
-    Autobiography Of A Terrorist *by Saïd Sayrafiezadeh,* The Most Dangerous
-    Highway In The World *by Kevin Artigue, and 444 Days* by Torange
-    Yeghiazarian.
+  text: ""
 ---
-#### **New Threads Festival 2027 Line-Up**
+Since its launch in 2011, many New Threads plays have continued on to receive mainstage productions, such as *The Return* by Hana Eady, *Pilgrimage* by Humaira Ghilzai and Bridgette Dutta Portman, *Scenes From 71* Years *by Hannah Khalil,* We Swim, We Talk, We Go to War *and* Urge For Going *by Mona Mansour,* Oh My Sweet Land *by Amir Nizar Zuabi,* Autobiography Of A Terrorist *by Saïd Sayrafiezadeh,* The Most Dangerous Highway In The World *by Kevin Artigue, and 444 Days* by Torange Yeghiazarian.
+
+
+
+## **New Threads Festival 2027 Line-Up**
