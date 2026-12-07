@@ -4,7 +4,7 @@ pre: A co-presentation with Brava
 season: 2027
 date: 2026-12-06T03:04:37.655Z
 start: 2027-03-08T21:00:37.669Z
-end: 2027-03-08T21:00:37.687Z
+end: ""
 heading: Celebrating International Women's Day
 description: In honor of International Women’s Day, Golden Thread’s *What Do the
   Women Say?* returns to the Brava Theater Center. Featuring music, spoken word,
