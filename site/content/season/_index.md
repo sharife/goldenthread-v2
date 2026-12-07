@@ -1,11 +1,10 @@
 ---
-title: "Golden Thread 2026 Season"
-currentseason: 2026
+title: "Golden Thread 2027 Season"
+currentseason: 2027
 header: 30 Years of Creativity, Courage and Connection
 intro: >
-  Golden Thread’s 30th Anniversary Season’s ambitious line-up brings bold and defiant storytelling to the fore! Join us as we celebrate 30 years of providing an essential communal space for joy and grief amid struggle, and manifest what the next 30 years could hold!
+  Following our wildly successful 30th Anniversary, our 2027 Season continues to expand our programming: Three full productions, return of the New Threads Festival with two new works, and our beloved celebration of International Women's Day. Join us to uplift these rarely told stories from some of the leading MENA artists in the Bay Area and beyond.
 ---
 
-### SEE ALSO: Golden Thread Announces New International Commission with Playwright Abhishek Majumdar  
-
-Read the [blog post](/posts/golden-thread-announces-new-international-commission-with-playwright-abhishek-majumdar/) to learn more.
+### Our Artistic Director Nabra Nelson says: 
+> *"In my first full season as Artistic Director, we are exploring a subject that is one of the closest to all of our hearts: Home. What else can immediately conjure warm, complicated, tingly, conflicted, and hopeful feelings than that word? For MENA communities, the idea of home brings butterflies and stones to our stomachs simultaneously. Home is the place where you find belonging, so what happens when the place where belong is no longer there or no longer the same?"*

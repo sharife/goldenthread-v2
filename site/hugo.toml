@@ -3,7 +3,7 @@ languageCode = "en-us"
 languageLang = "en"
 title = "Golden Thread Productions"
 [params] 
-	currentseason = "2026"
+	currentseason = "2027"
 
 # RSS, categories and tags disabled for an easy start
 # See configuration options for more details: 
@@ -22,37 +22,37 @@ disableKinds = ["RSS", "taxonomy", "taxonomyTerm"]
 		
   	[[menu.primary]]
 		parent = "season"
-		identifier = "what-do-the-women-say-2026"
-		name = "What Do The Women Say? 2026"
-		url = "/productions/what-do-the-women-say-2026/"
+		identifier = "what-do-the-women-say-2027"
+		name = "What Do The Women Say? 2027"
+		url = "/productions/what-do-the-women-say-2027/"
 		weight = 10
 
 		[[menu.primary]]
 		parent = "season"
-		identifier = "a-festival-of-palestinian-art"
-		name = "A Festival of Palestinian Art"
-		url = "/productions/a-festival-of-palestinian-art/"
+		identifier = "nubian-stories"
+		name = "Nubian Stories"
+		url = "/productions/nubian-stories/"
 		weight = 11
 
 		[[menu.primary]]
 		parent = "season"
-		identifier = "arab-spring"
-		name = "Arab Spring"
-		url = "/productions/arab-spring/"
+		identifier = "new-threads-festival-2027"
+		name = "New Threads Festival 2027"
+		url = "/productions/new-threads-festival-2027/"
 		weight = 12
 
 		[[menu.primary]]
 		parent = "season"
-		identifier = "icu"
-		name = "ICU (I See You): A One-Woman Play"
-		url = "/productions/icu-i-see-you-a-one-woman-play/"
+		identifier = "home"
+		name = "Home"
+		url = "/productions/home/"
 		weight = 13
 
 		[[menu.primary]]
 		parent = "season"
-		identifier = "reorient-festival-2026"
-		name = "ReOrient Festival 2026"
-		url = "/productions/reorient-festival-2026/"
+		identifier = "el-manshiyyeh"
+		name = "El-Manshiyyeh"
+		url = "/productions/el-manshiyyeh/"
 		weight = 14
 
 
