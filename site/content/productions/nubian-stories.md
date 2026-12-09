@@ -15,7 +15,7 @@ description: >-
 
   A personal and poetic exploration of what it means to lose and make a home, *Nubian Stories* is our new Artistic Director Nabra Nelson’s first full-length production at Golden Thread.
 background: ""
-titleimage: https://ucarecdn.com/70634fc1-97c4-4922-8165-7765e5718870/
+titleimage: https://ucarecdn.com/1714535e-f6a7-472e-8af5-52edd938fa67/
 programlabel: ""
 pdflabel: ""
 pdf: ""
