@@ -34,7 +34,9 @@ lists:
         itemend: ""
         title: The Empire
         pre: May 21-23, 2027
-        subtitle: b﻿y Abhishek Majumdar
+        subtitle: |-
+          b﻿y Abhishek Majumdar\
+          d﻿irected by Nabra Nelson
         text: 'Commissioned by Golden Thread Productions, in partnership with Humanitas
           Media, *The Empire* is based on Joshua Colangelo-Bryan’s book,
           ["Through the Gates of Hell: American Injustice at Guantánamo
