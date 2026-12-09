@@ -8,4 +8,4 @@ Following our wildly successful 30th Anniversary, our 2027 Season continues to e
 
 ### Our Artistic Director Nabra Nelson says:
 
-> *"In my first full season as Artistic Director, we are exploring a subject that is one of the closest to all of our hearts: Home. What else can immediately conjure warm, complicated, tingly, conflicted, and hopeful feelings than that word? For MENA communities, the idea of home brings butterflies and stones to our stomachs simultaneously. Home is the place where you find belonging, so what happens when the place where belong is no longer there or no longer the same?"*
+> *"In my first full season as Artistic Director, we are exploring a subject that is one of the closest to all of our hearts: Home. What else can immediately conjure warm, complicated, tingly, conflicted, and hopeful feelings than that word? For MENA communities, the idea of home brings butterflies and stones to our stomachs simultaneously. Home is the place where you find belonging, so what happens when the place where you belong is no longer there or no longer the same?"*
