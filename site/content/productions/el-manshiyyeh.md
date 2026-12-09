@@ -12,7 +12,7 @@ description: Inspired by Thornton Wilder’s *Our Town* and set in the city by t
   Starting in 1936 during the British Mandate and traveling to 1948 during the
   Nakba, the play lands in 2024 amid the ongoing genocide in Gaza.
 background: ""
-titleimage: https://ucarecdn.com/0de120cf-5852-4cc8-a715-31d5bf7dfa3f/
+titleimage: https://ucarecdn.com/2530f541-98e9-4642-9831-7539a621ab57/
 programlabel: ""
 pdflabel: ""
 pdf: ""
