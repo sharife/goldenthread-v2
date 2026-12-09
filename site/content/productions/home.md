@@ -8,14 +8,13 @@ end: 2027-08-01T19:00:50.289Z
 heading: ""
 description: A shrinking house. A girl in a bathtub waits. A man at a window
   talks to an unseen voice. A boy on a roof dreams of escape with a handful of
-  balloons. A woman imagines a life of pleasure with the man who lives inside
-  the TV. In a series of vignettes, an Iranian family reckons with the
-  sacrifices they’ve made to secure a home and the possibility of leaving it.
-  Written by one of the most prominent contemporary Iranian playwrights, *Home*
-  grapples with the cost of a deeply divided world on our most intimate
-  relations.
+  balloons. A woman imagines a life with the man who lives inside the TV. In a
+  series of deeply personal snapshots, an Iranian family reckons with the
+  sacrifices they’ve made to secure a home and the risk of leaving it. Written
+  by one of the most prominent contemporary Iranian playwrights, *Home* grapples
+  with the cost of a deeply divided world on our most intimate relations.
 background: ""
-titleimage: https://ucarecdn.com/5eba0c7a-10d5-4ccc-bd72-032cedcdd7e1/
+titleimage: https://ucarecdn.com/6c28d519-912a-4f73-a4c4-0d76e0609207/
 programlabel: ""
 pdflabel: ""
 pdf: ""
