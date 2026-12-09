@@ -12,7 +12,7 @@ description: "J﻿oin us for Golden Thread’s beloved staged reading series tha
   writers of MENA and non-MENA descent an authentic and supportive space to
   develop work about the our region. This year's Festival features two
   exceptional plays in development: *The Empire* by b﻿y Abhishek Majumdar and
-  *ICU (I See You)* by b﻿y Leyla Modirzadeh and Domenique Lozano."
+  *ICU* by b﻿y Leyla Modirzadeh and Domenique Lozano."
 titleimage: https://ucarecdn.com/8e6af798-5308-4d01-af91-3513f5c98090/
 program: ""
 pdflabel: ""
@@ -35,18 +35,21 @@ lists:
         title: The Empire
         pre: May 21-23, 2027
         subtitle: b﻿y Abhishek Majumdar
-        text: "Commissioned by Golden Thread Productions with support from Humanitas
+        text: 'Commissioned by Golden Thread Productions, in partnership with Humanitas
           Media, *The Empire* is based on Joshua Colangelo-Bryan’s book,
-          *[Through the Gates of Hell: American Injustice at Guantánamo
-          Bay](https://humanitasmedia.org/human-rights-books/)*. Drawing on
-          interviews with a wide range of voices connected to Guantánamo, this
-          hard-hitting play seeks to illuminate the human, political, and moral
-          dimensions of one of the most complex and haunting sites of
-          contemporary history."
+          ["Through the Gates of Hell: American Injustice at Guantánamo
+          Bay."](https://humanitasmedia.org/human-rights-books/) The book tells
+          the real-life story of an unlikely and deep friendship that developed
+          between a man imprisoned for more than five years at Guantánamo and
+          his lawyer, illuminating the human, political, and moral dimensions of
+          one of the most complex and haunting sites of contemporary history.
+          Drawing on interviews with a wide range of voices, this insightful new
+          play weaves together a mosaic of perspectives spanning Cuba, the
+          United States, Bahrain, Pakistan, Afghanistan, and Saudi Arabia.'
         image: https://ucarecdn.com/5e603ad1-1d2e-4dd7-b86d-b584fe795c38/
       - itemstart: ""
         itemend: ""
-        title: ICU (I See You)
+        title: ICU
         subtitle: |-
           b﻿y Leyla Modirzadeh and Domenique Lozano\
           d﻿irected by Domenique Lozano
