@@ -6,11 +6,13 @@ date: 2026-12-05T02:49:10.747Z
 start: 2027-09-17T20:00:10.752Z
 end: 2027-10-10T19:00:10.757Z
 heading: ""
-description: Inspired by Thornton Wilder’s *Our Town* and set in the city by the
-  same name, *El-Manshiyyeh* unfolds across three pivotal historical moments
-  painting a humanistic portrait of two intertwined families in Yafa, Palestine.
-  Starting in 1936 during the British Mandate and traveling to 1948 during the
-  Nakba, the play lands in 2024 amid the ongoing genocide in Gaza.
+description: In conversation with Thornton Wilder’s *Our Town* and set in the
+  city by the same name, *El-Manshiyyeh* unfolds across three pivotal historical
+  moments painting a humanistic portrait of two intertwined families in Yafa,
+  Palestine. Starting in 1936 during the British Mandate and traveling to 1948
+  during the Nakba, the play lands in 2024 amid the ongoing genocide in Gaza,
+  and beyond into an imagined future of innovation and prosperity for all of
+  Palestine.
 background: ""
 titleimage: https://ucarecdn.com/2530f541-98e9-4642-9831-7539a621ab57/
 programlabel: ""
