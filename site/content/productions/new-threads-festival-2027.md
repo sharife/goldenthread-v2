@@ -12,7 +12,7 @@ description: "J﻿oin us for Golden Thread’s beloved staged reading series tha
   writers of MENA and non-MENA descent an authentic and supportive space to
   develop work about the our region. This year's Festival features two
   exceptional plays in development: *The Empire* by b﻿y Abhishek Majumdar and
-  *ICU (I See You)* by b﻿y Leyla Modirzadeh and Domenique Lozano."
+  *ICU* by b﻿y Leyla Modirzadeh and Domenique Lozano."
 titleimage: https://ucarecdn.com/8e6af798-5308-4d01-af91-3513f5c98090/
 program: ""
 pdflabel: ""
@@ -49,7 +49,7 @@ lists:
         image: https://ucarecdn.com/5e603ad1-1d2e-4dd7-b86d-b584fe795c38/
       - itemstart: ""
         itemend: ""
-        title: ICU (I See You)
+        title: ICU
         subtitle: |-
           b﻿y Leyla Modirzadeh and Domenique Lozano\
           d﻿irected by Domenique Lozano
