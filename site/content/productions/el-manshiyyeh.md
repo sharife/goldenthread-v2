@@ -11,10 +11,9 @@ description: In conversation with Thornton Wilder’s *Our Town* and set in the
   moments painting a humanistic portrait of two intertwined families in Yafa,
   Palestine. Starting in 1936 during the British Mandate and traveling to 1948
   during the Nakba, the play lands in 2024 amid the ongoing genocide in Gaza,
-  and beyond into an imagined future of innovation and prosperity for all of
-  Palestine.
+  and beyond into an imagined Palestinian future.
 background: ""
-titleimage: https://ucarecdn.com/2530f541-98e9-4642-9831-7539a621ab57/
+titleimage: https://ucarecdn.com/8ac43f90-0243-4f54-a52e-a55c0b378150/
 programlabel: ""
 pdflabel: ""
 pdf: ""
