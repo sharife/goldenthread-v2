@@ -26,6 +26,24 @@ sidebar:
 
 **[We invite you to join us in securing the next 30 years of Golden Thread’s vibrant future.](https://goldenthread.my.salesforce-sites.com/donate/?dfId=a0n3Z00000tn4RsQAI)**
 
+
+
+### I﻿ DONATE TO GOLDEN THREAD BECAUSE...
+
+We’re deeply moved by our global community of supporters, who have shared these words as they join us for the GOLDEN30 Campaign. 
+
+“In memory of the children of Minab and the victims of the January 2026 massacre in Iran.” — *Sépidéh Asgari*
+
+"We are extremely proud of the immense impact that Golden Thread continues to have.  You inspire and amaze with each passing year. Thank you for helping our world heal!" — *Jamil Khoury & Malik Gillani*
+
+"Thank you for your much needed stories." — *Sumita Narendran*
+
+“I was thrilled to become part of the Golden Thread family beginning in this century. We will support you until we have nothing left to give!” — *Ruby & Alan Unger*
+
+"We believe in this company and the lineage of remarkable women behind this work!" — *Caitlin Nasema Cassidy*
+
+**What’s *your* reason for supporting Golden Thread?**
+
 ![30th Anniversary Board Match](https://ucarecdn.com/e3639abc-4367-456c-90b2-57c0c99237fd/)
 
 **In honor of our 30th Anniversary, Golden Thread Board Members, past and present, will match all donations made before 12/31 up to $28,000.**
