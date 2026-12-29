@@ -1,13 +1,19 @@
 ---
 title: "GOLDEN30: A Campaign for Our 30th Anniversary"
 sidebar:
-  heading: Donate now and double your impact!
+  heading: Get us to $30,000 for 30 years!
   text: >-
-    In honor of our 30th Anniversary, Golden Thread Board Members, past and
-    present, will match all donations made before 12/31 up to $28,000.
+    Put forth by Golden Thread Board members, past and present, the $28,000
+    Board Match was the highest  amount ever for Golden Thread. Thanks to the
+    generosity of our community, we have met and exceeded our goal already. 
 
 
-    #### [Will you join them today to help ensure Golden Thread's next 30 years?](https://goldenthread.my.salesforce-sites.com/donate/?dfId=a0n3Z00000tn4RsQAI)
+    BUT WE'RE NOT DONE YET.
+
+    HELP US GET TO $30,000 FOR 30 YEARS!
+
+
+    ###### [You can still donate and create a robust financial safety net for our 2027 Season!](https://goldenthread.my.salesforce-sites.com/donate/?dfId=a0n3Z00000tn4RsQAI)
 ---
 ![](https://ucarecdn.com/5fd121e3-0c57-45da-882f-a10bf4692fba/)
 
